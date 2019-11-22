@@ -1,6 +1,6 @@
 ### 0. How to get free Token for wechaty-puppet-padplus?
 
-The more info at [here](https://github.com/Chatie/wechaty/issues/1846), we can apply it by email for free.
+The more info at [here](https://github.com/wechaty/wechaty/wiki/Support-Developers), we can apply it by email for free.
 
 ### 1. What the differents between wechaty-puppet-padpro and wechaty-puppet-padplus?
 
