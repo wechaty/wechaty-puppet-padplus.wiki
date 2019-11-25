@@ -11,6 +11,7 @@ We have a brief summary of it, the link -> [Puppet Comparison](https://github.co
 ### When the terminal starts the project, the QR code is deformed
 ![](https://upload-1258770845.cos.ap-chengdu.myqcloud.com/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20191125103703.jpg)
 ```js
+//modify the small:true to small:false
 bot.on('scan', (qrcode) => {
     generate(qrcode, {
       small: true
@@ -19,6 +20,7 @@ bot.on('scan', (qrcode) => {
 
 ***
 ```js
+//changed
 bot.on('scan', (qrcode) => {
     generate(qrcode, {
       small: false
