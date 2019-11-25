@@ -8,7 +8,7 @@ We have a brief summary of it, the link -> [Puppet Comparison](https://github.co
 
 
 > *Welcome contribute to add more FAQ infos for the developers.*
-### 1.When the terminal starts the project, the QR code is deformed
+### 2. When the terminal starts the project, the QR code is deformed
 ![](https://upload-1258770845.cos.ap-chengdu.myqcloud.com/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20191125103703.jpg)
 ```js
 //modify the small:true to small:false
