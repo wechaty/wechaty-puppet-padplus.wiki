@@ -26,3 +26,5 @@ bot.on('scan', (qrcode) => {
       small: false
     })
 ```
+### 3.Problems about copying official documents and compiling errors
+Open the file tsconfig.json, check the compilation environment, and change Es5 to ES6
