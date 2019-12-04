@@ -63,12 +63,12 @@
 
 			```js
 			{
-			    text: '',
-			    title: moments.title || '',
-			    description: moments.description || '',
-			    contentUrl: moments.contentUrl || '',
-			    media: [],
-			    count: 0,
+			    text: string,
+			    title: string,
+			    description: string,
+			    contentUrl: string,
+			    media: MomentsMedia[], // put url link thumbnail here
+			    count: number, // the media length
 			}
 			```
 
